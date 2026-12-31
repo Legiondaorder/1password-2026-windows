@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_1password-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_1password-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 1Password 2026 is the current Windows desktop client from AgileBits. The releases page lists 8.12.50 as the newest build for Windows, and that is the version described here. The app stores logins, passkeys, cards, notes and API credentials in encrypted vaults, and it runs as a native Windows application with browser extensions for Chrome, Edge, Firefox and Brave plus a command-line interface and SSH agent for development work.
@@ -27,7 +27,7 @@ The main window is organised around vaults and categories on the left and the it
 ![1Password browser extension filling a username and password into a sign-in form](screenshots/1password-2026-1.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_1password-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_1password-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -126,7 +126,7 @@ Use the download button on this page — it opens the 1Password 2026 8.12.50 off
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_1password-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_1password-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
