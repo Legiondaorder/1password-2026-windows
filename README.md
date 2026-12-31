@@ -1,11 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="1Password 2026 logo" width="96"></p>
 <h1 align="center">1Password 2026</h1>
 <p align="center">Windows password manager from AgileBits with encrypted vaults, passkeys, browser autofill, Watchtower breach alerts and item sharing</p>
+<p align="center"><b>1Password 2026 8.12.50 — free download for Windows 10 and Windows 11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-8.12.50-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="https://software-expert.cc/download_1password-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -19,33 +22,34 @@ The main window is organised around vaults and categories on the left and the it
 
 ## Screenshots
 
-![1Password for Windows main window on the Watchtower tab, with vault sidebar, item list and security score for the Martinez Family account](screenshots/onepassword_2026_watchtower.png)
+![1Password for Windows main window on the Watchtower tab, with vault sidebar, item list and security score for the Martinez Family account](screenshots/1password-2026-2.png)
 
-![1Password browser extension filling a username and password into a sign-in form](screenshots/onepassword_2026_autofill.png)
+![1Password browser extension filling a username and password into a sign-in form](screenshots/1password-2026-1.png)
 
 <p align="center">
   <a href="https://software-expert.cc/download_1password-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Encrypted vaults:** Logins, passkeys, cards, identities, secure notes and API credentials live in vaults protected by a Secret Key plus the account password, so vault contents are never readable by the sync service.
-
 - **Watchtower:** The audit view scores a family or team vault and lists weak, reused, vulnerable or breached items, with a shareable score summary and links to fix each finding.
-
 - **Browser and app autofill:** Extensions fill usernames and passwords in Chrome, Edge, Firefox and Brave, and Quick Access fills Windows applications and confirms one-time codes.
-
 - **Password and passphrase generator:** Generates random passwords with adjustable length, symbols and digits, or word-based passphrases, and saves the result to the selected vault in one step.
-
 - **Passkeys and Windows Hello:** Passkeys can be created, stored and used for website sign-in, while Windows Hello biometrics or PIN unlock the app and approve sensitive actions.
-
 - **Item sharing:** Shares a single item as a link with an expiry date, or copies it to another vault, without giving the recipient access to the rest of the account.
-
 - **Travel Mode:** Removes vaults marked as safe for travel from the device and restores them when the trip is over, which keeps sensitive credentials off a laptop at borders.
-
 - **Developer tools:** A command-line interface, SSH agent, secret references for environment files and integrations with CI tools keep credentials out of source code.
 
-## How it works
+## What's new in 8.12.50
+
+- **Encrypted vaults**
+- **Watchtower**
+- **Browser and app autofill**
+- **Password and passphrase generator**
+
+## How to install
 
 1. Press the download button on this page and get the 1Password for Windows installer from the landing page, then run it; the 64-bit build supports both Intel and ARM Windows.
 2. Sign in with your account details and the Secret Key from your Emergency Kit, or create an account with the 14-day trial to try the desktop client first.
@@ -109,6 +113,14 @@ Yes. The account setup generates a PDF with the Secret Key and sign-in address. 
 
 </details>
 
+<details>
+<summary>Where can I download 1Password 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the 1Password 2026 8.12.50 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: 1password 2026 free download, 1password 2026 download for Windows.
+
+</details>
+
+
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -116,6 +128,11 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_1password-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
